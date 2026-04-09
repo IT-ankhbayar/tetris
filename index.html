@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pro Tetris JS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="board"></canvas>
+
+        <div class="side-panel">
+            <div class="box">
+                <h3>HOLD</h3>
+                <canvas id="hold-canvas" width="120" height="120"></canvas>
+            </div>
+            <div class="box">
+                <h3>NEXT</h3>
+                <canvas id="next-canvas" width="120" height="120"></canvas>
+            </div>
+            <div class="stats">
+                <p>BEST: <span id="high-score">0</span></p>
+                <p>SCORE: <span id="score">0</span></p>
+                <p>LINES: <span id="lines">0</span></p>
+                <p>LEVEL: <span id="level">0</span></p>
+                <p>HOLD: SHIFT</p>
+            </div>
+        </div>
+
+        <div id="game-over-screen" style="display: none;">
+            <h1>GAME OVER</h1>
+            <button id="restart-btn">PLAY AGAIN</button>
+        </div>
+    </div>
+    <script type="module" src="main.js"></script>
+</body>
+</html>
